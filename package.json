@@ -1,0 +1,16 @@
+{
+  "name": "caesar-shift",
+  "version": "0.1.0",
+  "description": "Caesar shift encoder and decoder CLI with Latin and Cyrillic alphabet detection.",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/caesar.ts && node --experimental-strip-types --check src/cli.ts"
+  },
+  "author": "Caleb Harper",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  }
+}
